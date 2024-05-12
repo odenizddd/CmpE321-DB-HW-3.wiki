@@ -65,4 +65,5 @@ Everything seems ok.
 ** Case 9 **: When a coach creates a new session and assigns it to a jury, that jury can see that match session among the match sessions they can rete until they rate it once. Then it no longer appears in the UI. I also tried to add a match session that was planned to be played in the future and that also didn't appear among the matched the jury cannot rate. It seems ok for the most part. However it got me thinking does it make sense to restrict the dates that coaches can choose for a session like we do. For example we only allow the coach to select a future date. However the match is already played and they are just registering it. Should we allow past matches to be registered? I should ask Mert Cengiz about this?
 
 ** Case 10 **: Required information is available. However I didn't check if the information is accurate at all. Should we test for it?
+Update: Data for Zehra Güneş looks correct.
  
