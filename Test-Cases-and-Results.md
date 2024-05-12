@@ -11,6 +11,7 @@ I'll be enlisting several test cases that we should be testing our application a
 4. Coaches shall be able to delete match sessions by providing session ID.
 5. Coaches shall be able to add a new match session.
 6. Coaches shall be able to create a squad for his/her newly created session.
+7. Coaches shall be able to see a list of all existing stadiums names and their countries.
 
 ## Test 1 (12.05.2024 - 15.45 PM)
 **Case 1**: I tested one instance of every user type and a database manager and all of them can login with their credentials. When incorrect credentials are entered there is no error message displayed but that is not a requirement anyways.
@@ -53,6 +54,8 @@ Everything seems ok.
 ** Case 5 **: I created a new match session. Then created another and observed match sessions cannot overlap message displayed. Everything seems ok.
 
 ** Case 6 **: Trying to create a squad with with fewer than or more than 6 players cause an alert to be displayed. Also when a player is added added with a position they are not registered to, an error message for that player is displayed. When I enter valid positions for the selected players page reloads without an error and that sessions is not listed among the sessions that the coach can create a squad for. Everything seems ok.
+
+** Case 7 **: Coaches can see available stadium and even if a stadium name is changed by a database manager, the new name is displayed. A-ok.
 
 
 
