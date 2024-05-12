@@ -44,7 +44,9 @@ Tested the same cases for coach. Bug occured. When a new coach is added and they
 
 Everything seems ok.
 
-** Case 3**: 
+** Case 3 **: I changed the name of a stadium and it worked. Red 'None' error occured. Fixed it easily enough.
+
+
 
 
  
