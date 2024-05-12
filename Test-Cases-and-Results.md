@@ -14,6 +14,7 @@ I'll be enlisting several test cases that we should be testing our application a
 7. Coaches shall be able to see a list of all existing stadiums names and their countries.
 8. Juries shall be able to view the average rating of all sessions that he/she rated also the count of total rated sessions by him/her.
 9. Juries shall be able to rate a session that are assigned to them only if they haven’t rated that session yet and if the current date is after the date of the specific match session.
+10. Players shall be able to view all of the players’ names and surnames that he/she has played within a session at least once. Also a player should see the height of the player that he/she played with the most. If there are more than one players that he/she played the most, he/she should see the average height of those players.
 
 ## Test 1 (12.05.2024 - 15.45 PM)
 **Case 1**: I tested one instance of every user type and a database manager and all of them can login with their credentials. When incorrect credentials are entered there is no error message displayed but that is not a requirement anyways.
@@ -63,11 +64,5 @@ Everything seems ok.
 
 ** Case 9 **: When a coach creates a new session and assigns it to a jury, that jury can see that match session among the match sessions they can rete until they rate it once. Then it no longer appears in the UI. I also tried to add a match session that was planned to be played in the future and that also didn't appear among the matched the jury cannot rate. It seems ok for the most part. However it got me thinking does it make sense to restrict the dates that coaches can choose for a session like we do. For example we only allow the coach to select a future date. However the match is already played and they are just registering it. Should we allow past matches to be registered? I should ask Mert Cengiz about this?
 
-
-
-
-
-
-
-
+** Case 10 **: Required information is available. However I didn't check if the information is accurate at all. Should we test for it?
  
