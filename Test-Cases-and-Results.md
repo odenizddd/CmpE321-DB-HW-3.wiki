@@ -36,5 +36,15 @@ Everything seems ok.
 
 Fixed the same red 'None' bug for juries and coaches as well.
 
+Tested duplicate username cases and login as well.
+
+Everything seems ok.
+
+Tested the same cases for coach. Bug occured. When a new coach is added and they don't have a team we cannot read the query result directly without None check. Fixed it.
+
+Everything seems ok.
+
+** Case 3**: 
+
 
  
