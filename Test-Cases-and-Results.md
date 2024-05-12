@@ -10,4 +10,31 @@ I'll be enlisting several test cases that we should be testing our application a
 3. Database managers shall be able to update stadium name.
 
 
-### Test 1
+## Test 1 (12.05.2024 - 15.45 PM)
+**Case 1**: I tested one instance of every user type and a database manager and all of them can login with their credentials. When incorrect credentials are entered there is no error message displayed but that is not a requirement anyways.
+
+**Case 2**: I created a new player with the following properties
+- username: deniz
+- password: deniz123
+- name: Deniz
+- surname: Demir
+- date_of_birth: 12.05.2024
+- height: 180
+- weight: 80
+- position: 1, 3
+- team: 0, 4
+
+Observed the following bug: Upon redirection to database manager page, there is a red 'None' text displayed. Solved the buy not stringifying the error object if it is None.
+
+Tried to add the user a second time and observed error message username already exists.
+
+Tried to add player with username 'Bob' and observed the message username already exists in database managers table.
+
+Also made sure that the new user can login.
+
+Everything seems ok.
+
+Fixed the same red 'None' bug for juries and coaches as well.
+
+
+ 
