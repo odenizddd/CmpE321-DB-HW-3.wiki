@@ -12,6 +12,8 @@ I'll be enlisting several test cases that we should be testing our application a
 5. Coaches shall be able to add a new match session.
 6. Coaches shall be able to create a squad for his/her newly created session.
 7. Coaches shall be able to see a list of all existing stadiums names and their countries.
+8. Juries shall be able to view the average rating of all sessions that he/she rated also the count of total rated sessions by him/her.
+9. Juries shall be able to rate a session that are assigned to them only if they haven’t rated that session yet and if the current date is after the date of the specific match session.
 
 ## Test 1 (12.05.2024 - 15.45 PM)
 **Case 1**: I tested one instance of every user type and a database manager and all of them can login with their credentials. When incorrect credentials are entered there is no error message displayed but that is not a requirement anyways.
@@ -56,6 +58,12 @@ Everything seems ok.
 ** Case 6 **: Trying to create a squad with with fewer than or more than 6 players cause an alert to be displayed. Also when a player is added added with a position they are not registered to, an error message for that player is displayed. When I enter valid positions for the selected players page reloads without an error and that sessions is not listed among the sessions that the coach can create a squad for. Everything seems ok.
 
 ** Case 7 **: Coaches can see available stadium and even if a stadium name is changed by a database manager, the new name is displayed. A-ok.
+
+** Casse 8 **: Required information is available.
+
+** Case 9 **: When a coach creates a new session and assigns it to a jury, that jury can see that match session among the match sessions they can rete until they rate it once. Then it no longer appears in the UI. I also tried to add a match session that was planned to be played in the future and that also didn't appear among the matched the jury cannot rate. It seems ok for the most part. However it got me thinking does it make sense to restrict the dates that coaches can choose for a session like we do. For example we only allow the coach to select a future date. However the match is already played and they are just registering it. Should we allow past matches to be registered? I should ask Mert Cengiz about this?
+
+
 
 
 
