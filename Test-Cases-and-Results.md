@@ -8,7 +8,9 @@ I'll be enlisting several test cases that we should be testing our application a
 1. Database managers and users should be able to login to their accounts using their credentials (username and password.). Make sure application doesn't break when incorrect credentials are entered.
 2. Database managers shall be able to add new Users (Players/Juries/Coaches) to the system. Make sure invalid inputs does not break the application. For example already existing usernames.
 3. Database managers shall be able to update stadium name.
-
+4. Coaches shall be able to delete match sessions by providing session ID.
+5. Coaches shall be able to add a new match session.
+6. Coaches shall be able to create a squad for his/her newly created session.
 
 ## Test 1 (12.05.2024 - 15.45 PM)
 **Case 1**: I tested one instance of every user type and a database manager and all of them can login with their credentials. When incorrect credentials are entered there is no error message displayed but that is not a requirement anyways.
@@ -45,6 +47,14 @@ Tested the same cases for coach. Bug occured. When a new coach is added and they
 Everything seems ok.
 
 ** Case 3 **: I changed the name of a stadium and it worked. Red 'None' error occured. Fixed it easily enough.
+
+** Case 4 **: I deleted a session and made sure it wasn't offered as one of the deletable matched anymore.
+
+** Case 5 **: I created a new match session. Then created another and observed match sessions cannot overlap message displayed. Everything seems ok.
+
+** Case 6 **: Trying to create a squad with with fewer than or more than 6 players cause an alert to be displayed. Also when a player is added added with a position they are not registered to, an error message for that player is displayed. When I enter valid positions for the selected players page reloads without an error and that sessions is not listed among the sessions that the coach can create a squad for. Everything seems ok.
+
+
 
 
 
