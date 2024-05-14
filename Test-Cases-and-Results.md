@@ -50,20 +50,20 @@ Tested the same cases for coach. Bug occured. When a new coach is added and they
 
 Everything seems ok.
 
-** Case 3 **: I changed the name of a stadium and it worked. Red 'None' error occured. Fixed it easily enough.
+**Case 3**: I changed the name of a stadium and it worked. Red 'None' error occured. Fixed it easily enough.
 
-** Case 4 **: I deleted a session and made sure it wasn't offered as one of the deletable matched anymore.
+**Case 4**: I deleted a session and made sure it wasn't offered as one of the deletable matched anymore.
 
-** Case 5 **: I created a new match session. Then created another and observed match sessions cannot overlap message displayed. Everything seems ok.
+**Case 5**: I created a new match session. Then created another and observed match sessions cannot overlap message displayed. Everything seems ok.
 
-** Case 6 **: Trying to create a squad with with fewer than or more than 6 players cause an alert to be displayed. Also when a player is added added with a position they are not registered to, an error message for that player is displayed. When I enter valid positions for the selected players page reloads without an error and that sessions is not listed among the sessions that the coach can create a squad for. Everything seems ok.
+**Case 6**: Trying to create a squad with with fewer than or more than 6 players cause an alert to be displayed. Also when a player is added added with a position they are not registered to, an error message for that player is displayed. When I enter valid positions for the selected players page reloads without an error and that sessions is not listed among the sessions that the coach can create a squad for. Everything seems ok.
 
-** Case 7 **: Coaches can see available stadium and even if a stadium name is changed by a database manager, the new name is displayed. A-ok.
+**Case 7**: Coaches can see available stadium and even if a stadium name is changed by a database manager, the new name is displayed. A-ok.
 
-** Casse 8 **: Required information is available.
+**Casse 8**: Required information is available.
 
-** Case 9 **: When a coach creates a new session and assigns it to a jury, that jury can see that match session among the match sessions they can rete until they rate it once. Then it no longer appears in the UI. I also tried to add a match session that was planned to be played in the future and that also didn't appear among the matched the jury cannot rate. It seems ok for the most part. However it got me thinking does it make sense to restrict the dates that coaches can choose for a session like we do. For example we only allow the coach to select a future date. However the match is already played and they are just registering it. Should we allow past matches to be registered? I should ask Mert Cengiz about this?
+**Case 9**: When a coach creates a new session and assigns it to a jury, that jury can see that match session among the match sessions they can rete until they rate it once. Then it no longer appears in the UI. I also tried to add a match session that was planned to be played in the future and that also didn't appear among the matched the jury cannot rate. It seems ok for the most part. However it got me thinking does it make sense to restrict the dates that coaches can choose for a session like we do. For example we only allow the coach to select a future date. However the match is already played and they are just registering it. Should we allow past matches to be registered? I should ask Mert Cengiz about this?
 
-** Case 10 **: Required information is available. However I didn't check if the information is accurate at all. Should we test for it?
+**Case 10**: Required information is available. However I didn't check if the information is accurate at all. Should we test for it?
 Update: Data for Zehra Güneş looks correct.
  
